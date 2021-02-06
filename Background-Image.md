@@ -1,0 +1,2 @@
+# Background Image
+To install open Windows Explorer and copy **%APPDATA%\Playnite\Themes\Fullscreen** into the navigation bar. Go into the folder for whatever version of PS5ish you have installed. Go into the Media folder and then copy in a **jpg** called **background.jpg**. It will then be used as the background for everything if Game Backgrounds are disabled.
