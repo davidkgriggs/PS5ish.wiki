@@ -1,4 +1,4 @@
-# Background Video,  Background Music & Profile Picture
+# Background Video, Background Music & Profile Picture
 The background video I have made myself, so it is not the PS5 one, I can't source that so I done the next best thing and made a similar one. I have made it in 4K (background_2160.mp4), 1080p (background_1080.mp4) and 21:9 Aspect Ratio (background_21-9.mp4) I am personally using background_1080.mp4 as its a smaller resource and looks the same quality wise.
 
 To install open Windows Explorer and copy **%APPDATA%\Playnite\Themes\Fullscreen** into the navigation bar. Go into the folder for whatever version of PS5ish you have installed.
