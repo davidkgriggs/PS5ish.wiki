@@ -23,3 +23,6 @@ Welcome to the PS5ish wiki! Please follow the guides below.
 
 ### HowLongToBeat - For information on how long to beat the game
 * [HowLongToBeat Integration](https://github.com/davidkgriggs/PS5ish/wiki/HowLongToBeat-Integration)
+
+***
+# Turning Things On and Off
