@@ -12,7 +12,7 @@ Welcome to the PS5ish wiki! Please follow the guides below.
 * [Background Video, Background Music & Profile Picture](https://github.com/davidkgriggs/PS5ish/wiki/Background-Video,-Background-Music-&-Profile-Picture)
 
 ### WITH Extra Metadata Tools
-* [Extra Metadata Tools Intergration](https://github.com/davidkgriggs/PS5ish/wiki/Extra-Metadata-Tools-Integration)
+* [Background Video, Background Music & Profile Picture](https://github.com/davidkgriggs/PS5ish/wiki/Extra-Metadata-Tools-Integration)
 ***
 
 # Plugin Installation
