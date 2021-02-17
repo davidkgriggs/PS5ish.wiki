@@ -1,0 +1,1 @@
+Can all now be done use the PS5ish Modifier Extension found here: https://playnite.link/forum/thread-587.html
