@@ -30,3 +30,4 @@ Welcome to the PS5ish wiki! Please follow the guides below.
 
 ***
 # Turning Things On and Off and Changing Labels
+* [Turning Things On and Off and Changing Labels](https://github.com/davidkgriggs/PS5ish/wiki/Turning-Things-On-and-Off-and-Changing-Labels)
