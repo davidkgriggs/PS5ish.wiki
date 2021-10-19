@@ -1,5 +1,6 @@
 Welcome to the PS5ish wiki! Please follow the guides below.
 
+# Playnite 8 Instructions Only:
 # Theme Installation Instructions
 * [Installation PS5ish](https://github.com/davidkgriggs/PS5ish/wiki/Installation-PS5ish)
 
